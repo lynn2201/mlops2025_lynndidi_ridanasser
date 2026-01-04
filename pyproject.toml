@@ -1,0 +1,19 @@
+[project]
+name = "ml-project"
+version = "0.1.0"
+description = "End-to-end MLOps project"
+requires-python = ">=3.10"
+
+dependencies = [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+]
+
+[project.scripts]
+train = "mlproject.train.cli:main"
+inference = "mlproject.inference.cli:main"
+
+[tool.uv]
+package = true
+
