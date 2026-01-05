@@ -1,2 +1,6 @@
+import subprocess
+
+
 def main():
-    print("Training pipeline placeholder")
+    subprocess.run(["python", "scripts/train.py"], check=True)
+
