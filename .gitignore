@@ -5,3 +5,12 @@ __pycache__/
 outputs/
 
 data/*.csv
+requirements.txt
+
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+data/*_clean.csv
+data/*_features.csv
